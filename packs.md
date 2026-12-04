@@ -6,6 +6,8 @@ order: 5
 permalink: /packs/
 ---
 
+- [「卡包分析」铁壁三人组 2026-12-03](/pack-iron-wall/) — Epic: Iron Wall，维埃拉双增能 107、舒梅切尔 108、马特拉齐 106，纯防守包。
+
 - [「卡包分析」范戴克领衔 ST 包 2026-11-26](/pack-squad-pillars/) — Show Time: Squad Pillars，150 人包，范戴克、塞梅尼奥满级 102，帕尔默 101。
 
 - [「卡包分析」J联赛月度MVP 2026-11-26](/pack-jleague/) — Show Time: J.LEAGUE Monthly MVPs，100 人包，四张 ST 双增能 105-106。
