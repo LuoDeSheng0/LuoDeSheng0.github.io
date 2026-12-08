@@ -6,6 +6,8 @@ order: 5
 permalink: /packs/
 ---
 
+- [「卡包分析」哈基米领衔 ST 包 2026-12-07](/pack-earthmover/) — Show Time: Earthmover，科内双增能 104，哈基米 93、楚阿梅尼 91。
+
 - [「卡包分析」巴萨包 2026-12-03](/pack-barcelona/) — FC Barcelona Pack 26-27，亚马尔、戈登双增能 104，俱乐部包可练级加点。
 
 - [「卡包分析」铁壁三人组 2026-12-03](/pack-iron-wall/) — Epic: Iron Wall，维埃拉双增能 107、舒梅切尔 108、马特拉齐 106，纯防守包。
