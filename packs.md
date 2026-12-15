@@ -6,6 +6,14 @@ order: 5
 permalink: /packs/
 ---
 
+- [「卡包分析」阿利松领衔 ST 包 2026-12-14](/pack-english-league-guardians/) — Show Time: English League Guardians，阿利松双增能 106、凯塞多 105、格瓦迪奥尔 104。
+
+- [「卡包分析」里贝里领衔 Epic 包 2026-12-10](/pack-munchen-rw/) — Epic: München RW，150 人包，里贝里双增能 108、拉姆 107、格策 107。
+
+- [「卡包分析」法比尼奥领衔 ST 包 2026-12-10](/pack-trendyol-mvps/) — Show Time: Trendyol Süper Lig Monthly MVPs Nov '26，法比尼奥、奥班、卡赫韦吉、尼贝尔双增能均为 105。
+
+- [「卡包分析」阿莱士 Epic 包 2026-12-10](/pack-alex/) — Epic: Alex，单主卡阿莱士双增能 105。
+
 - [「卡包分析」哈基米领衔 ST 包 2026-12-07](/pack-earthmover/) — Show Time: Earthmover，科内双增能 104，哈基米 93、楚阿梅尼 91。
 
 - [「卡包分析」巴萨包 2026-12-03](/pack-barcelona/) — FC Barcelona Pack 26-27，亚马尔、戈登双增能 104，俱乐部包可练级加点。
